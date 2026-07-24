@@ -1,0 +1,29 @@
+# Maven build output
+**/target/
+*.class
+*.jar
+
+# Sentinel runtime data
+logs/
+*.log
+config/authentication.json
+config/authentication.cache
+config/*.tmp
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environment files
+.env
+.env.*
+!.env.example

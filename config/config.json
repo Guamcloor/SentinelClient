@@ -1,0 +1,19 @@
+{
+  "server": {
+    "address": "play.server.net",
+    "port": 25565
+  },
+  "connection": {
+    "autoReconnect": true,
+    "reconnectDelaySeconds": 5
+  },
+  "console": {
+    "enableColors": true
+  },
+  "logging": {
+    "enabled": true
+  },
+  "developer": {
+    "enabled": false
+  }
+}
